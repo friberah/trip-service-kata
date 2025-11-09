@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TripServiceKata", "TripServiceKata\TripServiceKata.csproj", "{10CFCE93-8B95-7F1E-84A1-1892B672BF5C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TripServiceKata.Tests", "TripServiceKata.Tests\TripServiceKata.Tests.csproj", "{100DD37A-66C0-46EB-9BA2-CC1481DAA5E1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{10CFCE93-8B95-7F1E-84A1-1892B672BF5C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{10CFCE93-8B95-7F1E-84A1-1892B672BF5C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{10CFCE93-8B95-7F1E-84A1-1892B672BF5C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{10CFCE93-8B95-7F1E-84A1-1892B672BF5C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{100DD37A-66C0-46EB-9BA2-CC1481DAA5E1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{100DD37A-66C0-46EB-9BA2-CC1481DAA5E1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{100DD37A-66C0-46EB-9BA2-CC1481DAA5E1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{100DD37A-66C0-46EB-9BA2-CC1481DAA5E1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3483665F-6ABD-4520-BDFD-455B92FB6322}
+	EndGlobalSection
+EndGlobal
